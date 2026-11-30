@@ -126,7 +126,7 @@
             {
               "name": "Jamón y Queso",
               "price": "$4.800",
-              "available": false,
+              "available": true,
               "tags": [],
               "name_en": "Ham & Cheese",
               "desc": "Jamón cocido y queso muzzarella",
