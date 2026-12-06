@@ -65,7 +65,7 @@
             {
               "name": "Peperoni",
               "price": "$29.000",
-              "available": true,
+              "available": false,
               "tags": [],
               "name_en": "Pepperoni",
               "desc": "Salsa de tomate, queso muzzarella y peperoni",
