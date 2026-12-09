@@ -233,7 +233,7 @@
             {
               "name": "Pilsen",
               "price": "$9.000",
-              "available": true,
+              "available": false,
               "desc": "Rubia liviana y refrescante, con amargor suave y aroma a lúpulo floral",
               "beerCard": true,
               "image": "img/cervezas/Easy-Pilsen.png",
@@ -285,7 +285,7 @@
             {
               "name": "Old Garage IPA",
               "price": "$9.000",
-              "available": true,
+              "available": false,
               "desc": "IPA intensa con resina, pino y cítricos; amargor pronunciado y aroma potente",
               "beerCard": true,
               "image": "img/cervezas/Old-Garage-IPA.png",
@@ -298,7 +298,7 @@
             {
               "name": "Milk / Extra Stout",
               "price": "$9.000",
-              "available": false,
+              "available": true,
               "desc": "Oscura y cremosa con notas de café, chocolate y caramelo. Cuerpo lleno",
               "beerCard": true,
               "image": "img/cervezas/Milk-Stout.png",
