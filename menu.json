@@ -117,7 +117,7 @@
             {
               "name": "Bondiola con Barbacoa",
               "price": "$4.800",
-              "available": false,
+              "available": true,
               "tags": [],
               "name_en": "BBQ Pulled Pork",
               "desc": "Bondiola desmechada con cerveza negra y salsa barbacoa",
