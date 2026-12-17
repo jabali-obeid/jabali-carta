@@ -501,7 +501,7 @@
             },
             {
               "name": "Mac Grande",
-              "price": "$21.000",
+              "price": "$22.000",
               "available": true,
               "desc": "Medallón de carne vacuna, queso cheddar, lechuga, pepino, salsa Utah (mayonesa, ketchup, ajo, aceite de oliva, ciboulette, reducción de pepino en almíbar)",
               "tags": [
@@ -512,7 +512,7 @@
             },
             {
               "name": "Tercio de Libra",
-              "price": "$21.000",
+              "price": "$22.000",
               "available": true,
               "desc": "Medallón de carne vacuna, queso cheddar, pepino, salsa españa (cebolla, ketchup, mostaza)",
               "tags": [
@@ -523,7 +523,7 @@
             },
             {
               "name": "4-4-2",
-              "price": "$21.000",
+              "price": "$22.000",
               "available": true,
               "desc": "Medallón de carne vacuna, queso dambo, jamón cocido, lechuga, tomate y huevo frito",
               "tags": [
@@ -534,7 +534,7 @@
             },
             {
               "name": "Ricky Fort",
-              "price": "$21.000",
+              "price": "$22.000",
               "available": true,
               "desc": "Medallón de carne vacuna, manteca de roquefort y cebolla caramelizada",
               "tags": [
@@ -545,7 +545,7 @@
             },
             {
               "name": "Crispy",
-              "price": "$22.000",
+              "price": "$23.000",
               "available": true,
               "desc": "Medallón de carne vacuna, queso cheddar, panceta ahumada, cebolla crispy y salsa Utah",
               "tags": [
@@ -556,7 +556,7 @@
             },
             {
               "name": "Maradona",
-              "price": "$20.000",
+              "price": "$22.000",
               "available": true,
               "desc": "Medallón de carne vacuna, provoleta, salsa criolla, tomate y lechuga",
               "tags": [
@@ -581,7 +581,7 @@
           "items": [
             {
               "name": "Trucha al limón",
-              "price": "$29.000",
+              "price": "$30.000",
               "available": true,
               "desc": "Trucha a la plancha, lechuga, cebolla morada y salsa de queso crema, ciboulette y limón",
               "tags": [],
@@ -590,7 +590,7 @@
             },
             {
               "name": "Bondiola",
-              "price": "$23.000",
+              "price": "$24.000",
               "available": true,
               "desc": "Pan ciabatta, bondiola de cerdo desmechada, salsa barbacoa, cebolla caramelizada y queso gratinado",
               "tags": [],
@@ -608,7 +608,7 @@
             },
             {
               "name": "Vegano",
-              "price": "$20.000",
+              "price": "$21.000",
               "available": true,
               "desc": "Pan ciabatta, tofu a la plancha, ensalada mixta, hummus de garbanzos y veganesa de chimichurri",
               "tags": [
@@ -619,7 +619,7 @@
             },
             {
               "name": "Tostado clásico",
-              "price": "$15.000",
+              "price": "$16.000",
               "available": true,
               "desc": "Pan de molde, queso dambo y jamón cocido",
               "tags": [],
@@ -628,7 +628,7 @@
             },
             {
               "name": "Vegetariano caliente o tostado",
-              "price": "$18.000",
+              "price": "$19.000",
               "available": true,
               "desc": "Lechuga, tomate, zanahoria, palmitos, huevo duro y queso",
               "tags": [],
@@ -646,7 +646,7 @@
           "items": [
             {
               "name": "Ricky fort",
-              "price": "$14.000",
+              "price": "$17.000",
               "available": true,
               "desc": "Con manteca de roquefort y cebolla caramelizada",
               "tags": [],
@@ -655,7 +655,7 @@
             },
             {
               "name": "Criollo",
-              "price": "$13.000",
+              "price": "$16.000",
               "available": true,
               "desc": "Con salsa criolla (cebolla, tomate, morrón, ajo, perejil y vinagre)",
               "tags": [],
@@ -664,7 +664,7 @@
             },
             {
               "name": "Cheddar",
-              "price": "$13.000",
+              "price": "$16.000",
               "available": true,
               "desc": "Con queso cheddar cremoso",
               "tags": [],
@@ -673,7 +673,7 @@
             },
             {
               "name": "Pelado",
-              "price": "$11.000",
+              "price": "$13.000",
               "available": true,
               "desc": "Sin nada",
               "tags": [],
@@ -690,7 +690,7 @@
           "items": [
             {
               "name": "Papas fritas",
-              "price": "$14.000",
+              "price": "$15.000",
               "available": true,
               "tags": [
                 "vegano",
@@ -700,7 +700,7 @@
             },
             {
               "name": "Papas a caballo",
-              "price": "$16.000",
+              "price": "$17.000",
               "available": true,
               "desc": "Papas fritas con huevo frito",
               "tags": [],
@@ -709,7 +709,7 @@
             },
             {
               "name": "Papas con cheddar",
-              "price": "$18.000",
+              "price": "$20.000",
               "available": true,
               "desc": "Papas fritas con cheddar, panceta y cebolla de verdeo",
               "tags": [],
@@ -718,7 +718,7 @@
             },
             {
               "name": "Chips de batata",
-              "price": "$12.000",
+              "price": "$14.000",
               "available": true,
               "desc": "Rodajas finas de batatas fritas",
               "tags": [
@@ -730,7 +730,7 @@
             },
             {
               "name": "Provoleta con vegetales asados",
-              "price": "$17.000",
+              "price": "$18.000",
               "available": true,
               "desc": "A la plancha con puerro, tomates cherry y vinagreta de aceite de oliva, miel, vinagre, sal y pimienta",
               "tags": [],
@@ -739,7 +739,7 @@
             },
             {
               "name": "Provoleta con morcilla",
-              "price": "$17.000",
+              "price": "$18.000",
               "available": true,
               "desc": "A la plancha con morcilla cortada en rodajas",
               "tags": [],
@@ -755,7 +755,7 @@
           "items": [
             {
               "name": "Tropitango",
-              "price": "$19.000",
+              "price": "$20.000",
               "available": true,
               "desc": "Rúcula, queso brie, queso roquefort, tomates cherry, manzana verde, nueces y vinagreta de mostaza y miel",
               "tags": [],
@@ -764,7 +764,7 @@
             },
             {
               "name": "Ensalada Cesar",
-              "price": "$20.000",
+              "price": "$21.000",
               "available": true,
               "desc": "Lechuga, rúcula, pollo, parmesano, croutones y aderezo",
               "tags": [],
@@ -773,7 +773,7 @@
             },
             {
               "name": "Ensalada Serrana",
-              "price": "$19.000",
+              "price": "$21.000",
               "available": true,
               "desc": "Lechuga, rúcula, jamón crudo, croutones, parmesano, tomate y palta",
               "tags": [],
@@ -985,7 +985,7 @@
             },
             {
               "name": "Corona s/alcohol 330ml",
-              "price": "$7.000",
+              "price": "$8.000",
               "available": true,
               "tags": [
                 "sin-alcohol"
@@ -1001,28 +1001,28 @@
           "items": [
             {
               "name": "Andes 1L",
-              "price": "$11.000",
+              "price": "$12.000",
               "available": true,
               "tags": [],
               "name_en": "Andes Beer 1L"
             },
             {
               "name": "Patagonia 730cm³",
-              "price": "$13.000",
+              "price": "$14.000",
               "available": true,
               "tags": [],
               "name_en": "Patagonia Beer 730ml"
             },
             {
               "name": "Corona 330ml",
-              "price": "$7.000",
+              "price": "$8.000",
               "available": true,
               "tags": [],
               "name_en": "Corona Beer 330ml"
             },
             {
               "name": "Michelob lata",
-              "price": "$7.000",
+              "price": "$8.000",
               "available": false,
               "tags": [],
               "name_en": "Michelob Can Beer"
