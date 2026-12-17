@@ -10,7 +10,7 @@
           "items": [
             {
               "name": "Muzzarella",
-              "price": "$26.000",
+              "price": "$28.000",
               "available": true,
               "tags": [],
               "name_en": "Mozzarella",
@@ -19,8 +19,8 @@
             },
             {
               "name": "Napolitana",
-              "price": "$29.000",
-              "available": true,
+              "price": "$32.000",
+              "available": false,
               "tags": [],
               "name_en": "Neapolitan",
               "desc": "Salsa de tomate, tomate y ajo",
@@ -28,7 +28,7 @@
             },
             {
               "name": "Fugazzetta Rellena",
-              "price": "$45.000",
+              "price": "$49.000",
               "available": true,
               "tags": [],
               "name_en": "Stuffed Fugazzetta",
@@ -37,7 +37,7 @@
             },
             {
               "name": "Jamón y Morrón",
-              "price": "$31.000",
+              "price": "$34.000",
               "available": true,
               "tags": [],
               "name_en": "Ham & Roasted Red Pepper",
@@ -46,7 +46,7 @@
             },
             {
               "name": "Cuatro Quesos",
-              "price": "$29.000",
+              "price": "$33.000",
               "available": true,
               "tags": [],
               "name_en": "Four Cheese",
@@ -55,8 +55,8 @@
             },
             {
               "name": "Tomate y Huevo",
-              "price": "$29.000",
-              "available": true,
+              "price": "#31.000",
+              "available": false,
               "tags": [],
               "name_en": "Tomato & Sliced Egg",
               "desc": "Salsa de tomate, queso muzzarella, tomate y huevo duro rallado",
@@ -64,7 +64,7 @@
             },
             {
               "name": "Peperoni",
-              "price": "$29.000",
+              "price": "$32.000",
               "available": true,
               "tags": [],
               "name_en": "Pepperoni",
@@ -73,7 +73,7 @@
             },
             {
               "name": "Provolone",
-              "price": "$31.000",
+              "price": "$34.000",
               "available": true,
               "tags": [],
               "name_en": "Provolone",
@@ -82,7 +82,7 @@
             },
             {
               "name": "Rúcula y Crudo",
-              "price": "$35.000",
+              "price": "$38.000",
               "available": true,
               "tags": [],
               "name_en": "Arugula & Prosciutto",
@@ -91,7 +91,7 @@
             },
             {
               "name": "Champiñones y Panceta",
-              "price": "$35.000",
+              "price": "$38.000",
               "available": true,
               "tags": [],
               "name_en": "Mushroom & Bacon",
@@ -107,7 +107,7 @@
           "items": [
             {
               "name": "Carne",
-              "price": "$4.800",
+              "price": "$5.000",
               "available": true,
               "tags": [],
               "name_en": "Beef",
@@ -116,7 +116,7 @@
             },
             {
               "name": "Bondiola con Barbacoa",
-              "price": "$4.800",
+              "price": "$5.000",
               "available": true,
               "tags": [],
               "name_en": "BBQ Pulled Pork",
@@ -125,7 +125,7 @@
             },
             {
               "name": "Jamón y Queso",
-              "price": "$4.800",
+              "price": "$5.000",
               "available": true,
               "tags": [],
               "name_en": "Ham & Cheese",
@@ -134,7 +134,7 @@
             },
             {
               "name": "Cuatro Quesos",
-              "price": "$4.800",
+              "price": "$5.000",
               "available": true,
               "tags": [],
               "name_en": "Four Cheese",
@@ -143,8 +143,8 @@
             },
             {
               "name": "Caprese",
-              "price": "$4.800",
-              "available": true,
+              "price": "$5.000",
+              "available": false,
               "tags": [],
               "name_en": "Caprese",
               "desc": "Muzzarella, tomate y albahaca",
@@ -152,7 +152,7 @@
             },
             {
               "name": "Humita",
-              "price": "$4.800",
+              "price": "$5.000",
               "available": true,
               "tags": [],
               "name_en": "Sweet Corn",
@@ -161,7 +161,7 @@
             },
             {
               "name": "Verdura",
-              "price": "$4.800",
+              "price": "$5.000",
               "available": true,
               "tags": [],
               "name_en": "Spinach & Cheese",
@@ -171,7 +171,7 @@
             {
               "name": "Pollo al verdeo",
               "available": true,
-              "price": "$4.800",
+              "price": "$5.000",
               "tags": [],
               "name_en": "Chicken & Green Onion",
               "desc": "Pollo salteado, cebolla de verdeo, crema de leche y queso crema",
@@ -186,14 +186,14 @@
           "items": [
             {
               "name": "Muzzarella",
-              "price": "$5.000",
+              "price": "$6.000",
               "available": true,
               "tags": [],
               "name_en": "Mozzarella"
             },
             {
               "name": "Napolitana",
-              "price": "$6.000",
+              "price": "$7.000",
               "available": true,
               "tags": [],
               "name_en": "Neapolitan"
@@ -207,7 +207,7 @@
             },
             {
               "name": "Jamón y Morrón",
-              "price": "$6.000",
+              "price": "$7.000",
               "available": true,
               "tags": [],
               "name_en": "Ham & Roasted Red Pepper"
@@ -257,7 +257,7 @@
               "desc_en": "American Pale Ale with citrus hops, medium body, and a dry finish"
             },
             {
-              "name": "Irish Cream Ale",
+              "name": "Irish Cream Ale/Victoria",
               "price": "$9.000",
               "available": false,
               "desc": "Cream Ale estilo irlandés, suave y cremosa con notas tostadas y dulces",
@@ -319,7 +319,7 @@
             {
               "name": "Panqueques con dulce de leche",
               "price": "$9.000",
-              "available": true,
+              "available": false,
               "tags": [],
               "name_en": "Dulce de Leche Crêpes"
             },
@@ -427,7 +427,7 @@
             },
             {
               "name": "Corona s/alcohol 330ml",
-              "price": "$7.000",
+              "price": "$8.000",
               "available": true,
               "tags": [
                 "sin-alcohol"
@@ -443,28 +443,28 @@
           "items": [
             {
               "name": "Andes 1L",
-              "price": "$11.000",
+              "price": "$12.000",
               "available": true,
               "tags": [],
               "name_en": "Andes Beer 1L"
             },
             {
               "name": "Patagonia 730cm³",
-              "price": "$13.000",
+              "price": "$14.000",
               "available": true,
               "tags": [],
               "name_en": "Patagonia Beer 730ml"
             },
             {
               "name": "Corona 330ml",
-              "price": "$7.000",
+              "price": "$8.000",
               "available": true,
               "tags": [],
               "name_en": "Corona Beer 330ml"
             },
             {
               "name": "Michelob lata",
-              "price": "$7.000",
+              "price": "$8.000",
               "available": false,
               "tags": [],
               "name_en": "Michelob Can Beer"
